@@ -1,24 +1,109 @@
 {
   "ad": "asli-kobra",
-  "kaynak": "../kaynak/kobra.mp4",
+  "kaynak": "../kaynak/kobra-dongu.mp4",
   "cikti_klasoru": "..",
   "uzat": 2.6,
   "yazi_y": 1560,
-  "muzik": { "stil": "handpan", "tohum": 14, "bpm": 80, "seviye_db": -6, "konusma_var": true },
+  "muzik": {
+    "stil": "handpan",
+    "tohum": 14,
+    "bpm": 80,
+    "seviye_db": -6,
+    "konusma_var": true
+  },
   "konusma": "Bütün gün eğik mi oturdun? Nefes al, göğsünü kaldır. Nefes ver, in.",
-  "hook": { "metin": "Bütün gün eğik mi oturdun?", "alt": "Kobra duruşu", "boyut": 60, "bas": 0.2, "bit": 2.9, "y": 1560 },
-  "geri_sayim": { "bas": 0.0, "sure": 10, "x": 870, "y": 230, "boyut": 210 },
+  "hook": {
+    "metin": "Bütün gün eğik mi oturdun?",
+    "alt": "Kobra duruşu",
+    "boyut": 60,
+    "bas": 0.2,
+    "bit": 2.9,
+    "y": 1560
+  },
+  "geri_sayim": {
+    "bas": 9.6,
+    "sure": 15,
+    "x": 870,
+    "y": 230,
+    "boyut": 210
+  },
   "adimlar": [
-    { "no": "", "baslik": "Eller omuz altında", "altlar": ["Dirsekler gövdeye yakın"], "bas": 3.0, "bit": 4.1, "y": 1560 },
-    { "no": "↑", "baslik": "Nefes al, göğsünü kaldır", "bas": 4.1, "bit": 10.0, "y": 1500 },
-    { "no": "↓", "baslik": "Nefes ver, in", "bas": 6.1, "bit": 10.0, "y": 1628 },
-    { "no": "", "baslik": "5 kez tekrarla", "altlar": ["Sonra çocuk pozunda dinlen"], "bas": 10.0, "y": 1540 }
+    {
+      "no": "",
+      "baslik": "Eller omuz altında",
+      "altlar": [
+        "Dirsekler gövdeye yakın"
+      ],
+      "bas": 3.0,
+      "bit": 4.1,
+      "y": 1560
+    },
+    {
+      "no": "↑",
+      "baslik": "Nefes al, göğsünü kaldır",
+      "bas": 4.1,
+      "bit": 9.5,
+      "y": 1500
+    },
+    {
+      "no": "↓",
+      "baslik": "Nefes ver, in",
+      "bas": 6.1,
+      "bit": 9.5,
+      "y": 1628
+    },
+    {
+      "no": "",
+      "baslik": "Şimdi sen de yap",
+      "altlar": [
+        "3 tekrar · Nefesinle birlikte, yavaşça"
+      ],
+      "bas": 9.6,
+      "bit": 25.2,
+      "y": 1560
+    },
+    {
+      "no": "",
+      "baslik": "Şimdi çocuk pozunda dinlen",
+      "altlar": [
+        "5 tekrara çıkabilirsin"
+      ],
+      "bas": 25.2,
+      "y": 1540
+    }
   ],
-  "cta": { "metin": "Kaydet, akşam dene", "bas": 10.4, "y": 1720 },
+  "cta": {
+    "metin": "Kaydet, akşam dene",
+    "bas": 25.6,
+    "y": 1720
+  },
   "efektler": [
-    { "tur": "tik", "bas": 4.1, "sure": 0.5, "x": -400, "y": -400, "boyut": 40, "ses_db": -16 },
-    { "tur": "tik", "bas": 6.1, "sure": 0.5, "x": -400, "y": -400, "boyut": 40, "ses_db": -16 },
-    { "tur": "tik", "bas": 10.0, "sure": 1.6, "x": 870, "y": 230, "boyut": 230 }
+    {
+      "tur": "tik",
+      "bas": 4.1,
+      "sure": 0.5,
+      "x": -400,
+      "y": -400,
+      "boyut": 40,
+      "ses_db": -16
+    },
+    {
+      "tur": "tik",
+      "bas": 6.1,
+      "sure": 0.5,
+      "x": -400,
+      "y": -400,
+      "boyut": 40,
+      "ses_db": -16
+    },
+    {
+      "tur": "tik",
+      "bas": 24.6,
+      "sure": 1.6,
+      "x": 870,
+      "y": 230,
+      "boyut": 230
+    }
   ],
   "aciklama": "Bütün gün eğik mi oturdun? 🐍\n\nKobra duruşu (Bhujangasana), omurgayı destekler; sırt, üst gövde ve boyun bölgesindeki gerginliği azaltmaya yardımcı olabilir.\n\nNasıl yapılır?\n1️⃣ Mata yüzüstü uzan, bacaklarını geriye uzat. Ayak üstlerin yere bassın; kalça ve bacaklar yerde kalsın.\n2️⃣ Avuç içlerini omuzlarının altına, omuz genişliğinde yerleştir.\n3️⃣ Nefes alırken sırt kaslarınla başını ve göğsünü yerden kaldır. Dirsekler gövdeye yakın, omuzlar kulaklardan uzak.\n4️⃣ Nefes verirken göğsünü ve alnını kontrollü şekilde mata indir.\n\n🔁 5 kez tekrarla, sonra çocuk pozunda (Balasana) sırtını dinlendir.\n\n⚠️ Bel fıtığı, sırt sakatlığı ya da hamilelik durumunda önce doktoruna danış. Belinde ağrı hissedersen dur; göğsünü sadece rahat edebildiğin kadar kaldır.\n\n👇 Bugün kaç saat oturdun? Yorumlara yaz!\n🔖 Akşam denemek için kaydet.\n\nBen Aslı. Bedenine Yolculuk'ta her gün birkaç saniyelik küçük adımlar.\n\n🤖 Videodaki görüntüler yapay zekâ ile üretildi.\n\n#kobraduruşu #yoga #sırtağrısı #duruşbozukluğu #masabaşı #esneme #yenibaşlayanlar #bedenineyolculuk #shorts"
 }
