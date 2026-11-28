@@ -593,3 +593,9 @@ Konuşma: "Regl ağrısına ne iyi gelir? ... Karnına sıcak bir yastık koy, .
 Not: kesin vaat yok ("hafifletmeye yardımcı olabilir"); açıklamada şiddetli ağrıda kadın doğum uzmanı uyarısı.
 Sahne 1 (yeni, başa): buharlı banyo, beyaz waffle bornoz, tezgâhta çay. "Regl dönemin başladığında önce ılık bir duş al ... karın kaslarını gevşet. ... Sonra zencefil, rezene ya da papatya çayıyla ... bedenini ve zihnini sakinleştir."
 Sahne 2 konuşması (soru başa kart olarak taşındı): "Sonra karnına sıcak bir yastık koy, ... dizlerini göğsüne çek ... ve yavaşça sallan. ... Derin nefes al."
+
+## 🐍 Kobra duruşu (Bhujangasana) (28 Kasım 2026)
+Kıyafet: mercan (coral) tayt takım. Gün ışıklı salon, mat. Kamera matın önünde yer seviyesinde → yüz ilk karede kameraya dönük.
+Hook: "Bütün gün eğik mi oturdun?" (herkes). Konuşma: "Bütün gün eğik mi oturdun? ... Yüzüstü uzan, ellerini omuzlarının altına koy. ... Nefes al, göğsünü kaldır. ... Nefes ver, in."
+B (isteğe bağlı uzatma): 2 tekrar kobra + çocuk pozu, sessiz → 15 sn sayaçlı döngü.
+Açıklama uyarısı: bel fıtığı, sırt sakatlığı, hamilelik → önce doktor; bel ağrırsa dur.
