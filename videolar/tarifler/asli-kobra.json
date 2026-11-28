@@ -1,8 +1,8 @@
 {
   "ad": "asli-kobra",
-  "kaynak": "../kaynak/kobra-dongu.mp4",
+  "kaynak": "../kaynak/kobra-uzun.mp4",
   "cikti_klasoru": "..",
-  "uzat": 2.6,
+  "uzat": 2.4,
   "yazi_y": 1560,
   "muzik": {
     "stil": "handpan",
@@ -22,7 +22,7 @@
   },
   "geri_sayim": {
     "bas": 9.6,
-    "sure": 15,
+    "sure": 10,
     "x": 870,
     "y": 230,
     "boyut": 210
@@ -56,25 +56,35 @@
       "no": "",
       "baslik": "Şimdi sen de yap",
       "altlar": [
-        "3 tekrar · Nefesinle birlikte, yavaşça"
+        "Nefesinle birlikte, yavaşça"
       ],
       "bas": 9.6,
-      "bit": 25.2,
+      "bit": 17.4,
       "y": 1560
     },
     {
       "no": "",
-      "baslik": "Şimdi çocuk pozunda dinlen",
+      "baslik": "Çocuk pozunda dinlen",
       "altlar": [
-        "5 tekrara çıkabilirsin"
+        "Kalçan topuklarında, alnın yerde"
       ],
-      "bas": 25.2,
+      "bas": 17.5,
+      "bit": 20.0,
+      "y": 1560
+    },
+    {
+      "no": "",
+      "baslik": "5 tekrara çıkabilirsin",
+      "altlar": [
+        "Belinde ağrı olursa dur"
+      ],
+      "bas": 20.0,
       "y": 1540
     }
   ],
   "cta": {
     "metin": "Kaydet, akşam dene",
-    "bas": 25.6,
+    "bas": 20.4,
     "y": 1720
   },
   "efektler": [
@@ -98,7 +108,7 @@
     },
     {
       "tur": "tik",
-      "bas": 24.6,
+      "bas": 19.6,
       "sure": 1.6,
       "x": 870,
       "y": 230,
