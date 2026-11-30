@@ -36,3 +36,21 @@ videonun **alt yarısına** "Abone ol" + "Önerilen video" öğelerini yerleşti
 
 ## Shorts köprüsü
 Eski dikey (9:16) videoları Shorts olarak yükle, her birinin "İlgili video" alanına bu videoyu bağla.
+
+---
+
+## v2 (yeni giriş kurgusu) — `regl_agrisi_follow_along_v2_1080p.mp4` (2:15)
+v2'yi yüklersen açıklamadaki "Bölümler" kısmını bununla değiştir:
+
+```
+Bölümler:
+00:00 Regl döneminde hormonlar, dopamin ve endorfin
+00:10 1. Adım: Sıcak su torbası terapisi
+00:20 2. Adım: Vagus siniri ve endorfin
+00:30 30 saniye birlikte esneme ve nefes
+01:00 Diyafram nefesi ile krampları gevşetme
+01:20 Ilık duş ve bitki çayı ritüeli
+01:36 3. Adım: Dopamin dengeleme ve dijital mola
+01:54 Şefkatli kapanış
+```
+Bitiş ekranı: 02:03–02:15.

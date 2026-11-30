@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
 """Regl Ağrısı Follow-Along videosu: 10 klibi kurgu planına göre birleştirir.
 
-Kullanım: python3 build.py <klip_klasoru> <cikti_klasoru>
+Kullanım: python3 build.py <klip_klasoru> <cikti_klasoru> [v2]
+v2: izleyici tutma verisine göre yeni sıra — kapakla eşleşen 3 sn teaser + hook ile açılış,
+    kararmadan açılış yok, adımlar öne, çay sahneleri sona ve normal hızda.
 Klasörde sahne sırasıyla eşleşen dosyalar (SCENES listesindeki önekler) bulunmalı.
 """
 import glob, os, subprocess, sys
 
 SRC, OUT = sys.argv[1], sys.argv[2]
+V2 = len(sys.argv) > 3 and sys.argv[3] == "v2"
 TMP = os.path.join(OUT, "_seg")
 os.makedirs(TMP, exist_ok=True)
 
@@ -136,17 +139,42 @@ def dur(p):
                                           "-of", "csv=p=0", p]).decode())
 
 
+if V2:
+    # Açılış: kapaktaki sıcak su torbası anı (Sahne 4, 3.5–6.5 sn) + hook yazısı,
+    # ardından Sahne 1 görüntüsü. Ses baştan itibaren Sahne 1'in konuşması (J-cut).
+    hook = esc("2 dakika benimle kal, karnın gevşesin")
+    out1 = os.path.join(TMP, "v2_s01.mp4")
+    fc1 = (
+        f"[0:v]trim=3.5:6.5,setpts=PTS-STARTPTS,{NORM},"
+        f"drawtext=fontfile={FONT_M}:text='{hook}':fontsize=52:fontcolor={CREAM}:x=(w-tw)/2:y=h-th-90"
+        f":shadowcolor=black@0.55:shadowx=0:shadowy=3:box=1:boxcolor=black@0.25:boxborderw=18"
+        f":alpha='min(1,t/0.25)'[tz];"
+        f"[1:v]trim=3:10,setpts=PTS-STARTPTS,{NORM}[s1];"
+        f"[tz][s1]concat=n=2:v=1:a=0,{WARM},{NORM}[v];"
+        "[1:a]atrim=0:10,asetpts=PTS-STARTPTS,aresample=48000[a]"
+    )
+    run(["-i", CLIP[4], "-i", CLIP[1], "-filter_complex", fc1, "-map", "[v]", "-map", "[a]"] + ENC + [out1])
+    segs[1] = out1
+    # Çay sahneleri normal hızda ve kısaltılmış
+    segs[3] = seg(3, "trim=0:7,setpts=PTS-STARTPTS", "atrim=0:7,asetpts=PTS-STARTPTS,afade=t=out:st=6.4:d=0.6")
+    segs[9] = seg(9, "trim=0:8,setpts=PTS-STARTPTS", "atrim=0:8,asetpts=PTS-STARTPTS,afade=t=out:st=7.4:d=0.6")
+
+
 # Birleştirme: geçiş süresi (0 = düz kesme). Geçiş i → i+1 arasında
-XF = {1: 0.5, 7: 0.5, 10: 1.0}
-order = list(range(1, 12))
+if V2:
+    order = [1, 4, 5, 6, 7, 2, 3, 8, 9, 10, 11]
+    XF = {7: 0.5, 3: 0.5, 10: 1.0}  # anahtar = geçişten önceki sahne
+else:
+    order = list(range(1, 12))
+    XF = {1: 0.5, 7: 0.5, 10: 1.0}
 inputs, fc, starts = [], [], {}
 for i in order:
     inputs += ["-i", segs[i]]
 for k in range(len(order)):  # zaman tabanlarını eşitle (xfade şartı)
     fc.append(f"[{k}:v]setpts=PTS-STARTPTS,fps=24,settb=AVTB[iv{k}]")
     fc.append(f"[{k}:a]asetpts=PTS-STARTPTS[ia{k}]")
-vprev, aprev, t = "[iv0]", "[ia0]", dur(segs[1])
-starts[1] = 0.0
+vprev, aprev, t = "[iv0]", "[ia0]", dur(segs[order[0]])
+starts[order[0]] = 0.0
 for k, i in enumerate(order[1:], start=1):
     prev = order[k - 1]
     d = XF.get(prev, 0)
@@ -166,7 +194,7 @@ for k, i in enumerate(order[1:], start=1):
 # YouTube 1080p yüklemelerde daha yüksek bit hızı verir: lanczos ile 1080p'ye büyüt
 fc.append(f"{vprev}fade=t=out:st={t-2:.3f}:d=2,scale=1920:1080:flags=lanczos,format=yuv420p[vf]")
 fc.append(f"{aprev}afade=t=out:st={t-2:.3f}:d=2,loudnorm=I=-16:TP=-1.5:LRA=11[af]")
-final = os.path.join(OUT, "regl_agrisi_follow_along_1080p.mp4")
+final = os.path.join(OUT, "regl_agrisi_follow_along_v2_1080p.mp4" if V2 else "regl_agrisi_follow_along_1080p.mp4")
 run(inputs + ["-filter_complex", ";".join(fc), "-map", "[vf]", "-map", "[af]",
               "-movflags", "+faststart",
               "-c:v", "libx264", "-preset", "slow", "-crf", "20", "-profile:v", "high",
