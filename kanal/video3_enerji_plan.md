@@ -26,3 +26,10 @@ ileri-geri döngüyle 20 sn'ye uzatılır). Dinamizm müzikten değil ritimden: 
 - Kapak: Sahne 1 karesi, "DOĞAL ENERJİ" + şerit "3 Dakikalık Hareket Rutini".
 - Sağlık dili: "ödem atar" yok → "hafiflemiş hissetmene yardımcı olur". Açıklamaya doktor uyarısı.
 - Shorts: Sahne 2, 3, 6 ve 7'den 3–4 adet 30 sn'lik dikey kesit.
+
+## Gelen klipler
+| Sahne | Dosya | Not |
+|---|---|---|
+| 1 | `kanal/klipler/video3/sahne01.mp4` | Kullanılabilir. İlk ~1 sn (koyu sütun kenarı, durağan) kurguda kesilecek. |
+| 2 | `kanal/klipler/video3/sahne02.mp4` | Topuk yaylanması görünmüyor; kameraya yürüyüp konuşuyor. Döngü + sayaç yerine düz 10 sn kullanılacak (ya da yeniden üretilirse değiştirilecek). |
+| 3–10 | — | Bekleniyor. Kıyafet: tüm beige (ten rengine yakın) — krem üst + mocha tayt önerildi, karar bekleniyor. |
