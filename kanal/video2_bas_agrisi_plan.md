@@ -7,7 +7,7 @@ Seri: "Doğal Ağrı Kesici" (Video 1'in devamı). 16:9, 10 sn'lik Gemini kliple
 6 Soğuk kompres → 7 Ilık ayak banyosu → 8 4-7-8 nefesi → 9 Bitki çayı → 10 Kapanış
 
 ## Ortak blok (her prompta aynen eklenir)
-> Cinematic 16:9 horizontal video, 10 seconds. The same woman in her early 40s, silver-blonde hair in a low messy bun, thin round glasses, natural makeup, calm and warm expression. Outfit: ribbed latte/camel-colored crop top and matching high-waisted leggings, with a soft cream-white open cardigan. Cozy home with warm oak wood, cream textiles, terracotta accents, dim warm yellow lamp light, candles. Soft shallow depth of field, slow gentle camera movement, warm muted palette, no on-screen text, no music, quiet room tone.
+> Cinematic 16:9 horizontal video, 10 seconds. The same woman in her 30s, silver-blonde hair in a low messy bun, thin round glasses, natural makeup, calm and warm expression. Outfit: ribbed latte/camel-colored crop top and matching high-waisted leggings, with a soft cream-white open cardigan. Cozy home with warm oak wood, cream textiles, terracotta accents, dim warm yellow lamp light, candles. Soft shallow depth of field, slow gentle camera movement, warm muted palette, no on-screen text, no music, quiet room tone.
 
 ## Sahne promptları
 1. **Kanca** — Dim bedroom, curtains half-closed, warm bedside lamp. She sits on the edge of the bed, looks into the camera with empathy, gently touches her temple with two fingers. She speaks softly in Turkish: "Başın zonkluyor ama hemen ağrı kesiciye uzanmak istemiyor musun? Gel, birlikte sakinleşelim."

@@ -4,7 +4,7 @@ Yeni mini seri: "Doğal Enerji". 16:9, 10 sn'lik Gemini klipleri. Hedef süre ~3
 ileri-geri döngüyle 20 sn'ye uzatılır). Dinamizm müzikten değil ritimden: sayan ses, tekrar sayacı, kısa kesmeler.
 
 ## Ortak blok (her prompta aynen eklenir)
-> Cinematic 16:9 horizontal video, 10 seconds. The same woman in her early 40s, silver-blonde hair in a low messy bun, thin round glasses, natural makeup, warm and energetic but gentle expression. Outfit: ribbed camel/latte-colored crop top and matching high-waisted leggings, cream socks. Bright cozy living room in soft warm morning sunlight: warm oak floor, cream sofa and rug, terracotta accents, dried pampas grass, plants. Full body visible from head to feet, natural realistic movement and correct anatomy, smooth gentle camera movement, warm muted palette, no on-screen text, no music, quiet room tone.
+> Cinematic 16:9 horizontal video, 10 seconds. The same woman in her 30s, silver-blonde hair in a low messy bun, thin round glasses, natural makeup, warm and energetic but gentle expression. Outfit: ribbed camel/latte-colored crop top and matching high-waisted leggings, cream socks. Bright cozy living room in soft warm morning sunlight: warm oak floor, cream sofa and rug, terracotta accents, dried pampas grass, plants. Full body visible from head to feet, natural realistic movement and correct anatomy, smooth gentle camera movement, warm muted palette, no on-screen text, no music, quiet room tone.
 
 ## Sahne promptları
 1. **Kanca (kapak sahnesi)** — She stands in the middle of the living room, raises both arms overhead in a big wake-up stretch, then lowers them and smiles at the camera. She speaks in Turkish with warm energy: "Yorgun ve şişkin mi hissediyorsun? Kalk, üç dakika benimle hareket et."

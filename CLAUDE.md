@@ -11,7 +11,7 @@ ya da video eklendiğinde **bu dosyayı güncelle** (en alttaki "Video kayıtlar
   `kurgu/build.py` (ffmpeg) ile yapılıyor.
 
 ## Görsel kimlik (her videoda aynı kalmalı)
-- **Karakter:** 40'larının başında kadın, gümüş-sarı saç alçak dağınık topuz, ince yuvarlak gözlük,
+- **Karakter:** 30'lu yaşlarında kadın (kullanıcının isteği — yaşı 40'a çıkarma; promptlarda "in her 30s"), gümüş-sarı saç alçak dağınık topuz, ince yuvarlak gözlük,
   doğal makyaj, sakin ve sıcak ifade.
 - **Mekan:** Sıcak meşe, krem tekstil, terrakota/toprak vurgular, loş sarı abajur ışığı, mumlar.
 - **Kıyafet:** Krem/beyaz + toprak tonları (vizon, sütlü kahve, camel), fitilli/pamuklu.
