@@ -47,4 +47,4 @@ ya da video eklendiğinde **bu dosyayı güncelle** (en alttaki "Video kayıtlar
 | 1 | Regl Döneminde Doğal Ağrı Kesici: Endorfin ve Dopamin Yükselten Ev Rutini | 2:25 | Yayında. 1,6B izlenme, 24,1 saat izlenme süresi. Tutma: 0:30'da %38. |
 | 1-v2 | Aynı video, yeni giriş kurgusu (`cikti/regl_agrisi_follow_along_v2_1080p.mp4`) | 2:15 | Hazır, yüklenmesi bekleniyor. |
 | 2 | Baş Ağrısı ve Migren Ataklarını Hafifleten Doğal Rahatlama Rutini | ~2:40 hedef | Plan + 10 Gemini promptu hazır (`kanal/video2_bas_agrisi_plan.md`). Klipler bekleniyor. |
-| 3 | Regl Öncesi Şişkinlik ve Halsizlik İçin 3 Dakikalık Enerji Rutini ("Doğal Enerji" serisi) | ~3:00 hedef | 10 Gemini promptu hazır (`kanal/video3_enerji_plan.md`). Klipler bekleniyor. |
+| 3 | Regl Öncesi Şişkinlik ve Halsizlik İçin 3 Dakikalık Enerji Rutini ("Doğal Enerji" serisi) | ~3:00 hedef | 10 Gemini promptu hazır (`kanal/video3_enerji_plan.md`). Sahne 1–2 geldi; 3–10 bekleniyor. Kıyafet: tüm-bej takımla devam (kullanıcı kararı). |

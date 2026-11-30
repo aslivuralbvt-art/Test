@@ -32,4 +32,4 @@ ileri-geri döngüyle 20 sn'ye uzatılır). Dinamizm müzikten değil ritimden: 
 |---|---|---|
 | 1 | `kanal/klipler/video3/sahne01.mp4` | Kullanılabilir. İlk ~1 sn (koyu sütun kenarı, durağan) kurguda kesilecek. |
 | 2 | `kanal/klipler/video3/sahne02.mp4` | Topuk yaylanması görünmüyor; kameraya yürüyüp konuşuyor. Döngü + sayaç yerine düz 10 sn kullanılacak (ya da yeniden üretilirse değiştirilecek). |
-| 3–10 | — | Bekleniyor. Kıyafet: tüm beige (ten rengine yakın) — krem üst + mocha tayt önerildi, karar bekleniyor. |
+| 3–10 | — | Bekleniyor. Kıyafet kararı (kullanıcı): mevcut tüm-bej takımla devam (A); ortak blok değişmeyecek. |
