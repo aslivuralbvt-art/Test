@@ -33,3 +33,9 @@ ileri-geri döngüyle 20 sn'ye uzatılır). Dinamizm müzikten değil ritimden: 
 | 1 | `kanal/klipler/video3/sahne01.mp4` | Kullanılabilir. İlk ~1 sn (koyu sütun kenarı, durağan) kurguda kesilecek. |
 | 2 | `kanal/klipler/video3/sahne02.mp4` | Topuk yaylanması görünmüyor; kameraya yürüyüp konuşuyor. Döngü + sayaç yerine düz 10 sn kullanılacak (ya da yeniden üretilirse değiştirilecek). |
 | 3–10 | — | Bekleniyor. Kıyafet kararı (kullanıcı): mevcut tüm-bej takımla devam (A); ortak blok değişmeyecek. |
+
+## Durum: ŞİMDİLİK İPTAL (askıda)
+Gemini kalan sahnelerde "I can't make videos of real people in situations like that" diyerek reddetti.
+Olası nedenler: gerçek kişi referans fotoğrafı + bedene odaklı içerik (dar, ten rengine yakın takım, crop top, kalça hareketleri).
+Yeniden başlanırsa: AI üretimi karakter görseli referans, kıyafet "loose cream-white long-sleeve cotton top and relaxed camel jogger pants",
+Sahne 1–2 yeni kıyafetle yeniden üretilir; ya da kullanıcı rutini kendisi çeker.
