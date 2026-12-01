@@ -28,6 +28,7 @@ ya da video eklendiğinde **bu dosyayı güncelle** (en alttaki "Video kayıtlar
   2. İlk 0–3 sn: kapakla aynı an + hook yazısı ("2 dakika benimle kal, …"), altında konuşma sesi başlar (J-cut).
   3. İlk rutin adımı en geç 0:10'da başlasın. Yavaş/sessiz ritüel sahneleri (çay vb.) ortaya-sona, normal hızda.
   4. Follow-along bölümleri (esneme, nefes) klibi ileri-geri döngüyle uzatıp sayaçla ver — izleyici burada kalıyor.
+  - Konuşan klip ileri-geri döngüyle UZATILMAZ (dudak oynar, ses yok — kullanıcı fark etti). Uzatma için konuşmasız klip kullan.
 
 ## Sağlık içeriği kuralları
 - Tedavi iddiası yok: "iyileştirir/damarları açar/kan basıncını çeker" gibi ifadeler yerine
