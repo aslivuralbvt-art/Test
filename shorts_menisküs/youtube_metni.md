@@ -1,7 +1,7 @@
 # Shorts — Diz Menisküsü Neden Yırtılır?
 
 ## Başlık
-Menisküs Neden Yırtılır? Tek Bir Hata 🦵 #shorts
+Menisküs Neden Yırtılır? Dizindeki Gizli Amortisör 🦵 #shorts
 
 ## Açıklama
 Dizinin içinde, kemiklerin arasında iki küçük C şeklinde yastıkçık var: menisküsler. Dizine binen yükü emer, eklemi korurlar; tıpkı bir amortisör gibi.
