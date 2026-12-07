@@ -1,7 +1,7 @@
 # Shorts — Çapraz Bağ Nedir, Neden Kopar?
 
 ## Başlık
-Çapraz Bağ Nedir, Neden Kopar? 🦵 3 Sebep #shorts
+Çapraz Bağın Neden Kopar? 3 Büyük Risk 🦵 #shorts
 
 ## Açıklama
 Dizinin tam ortasında çarpı işareti gibi kesişen iki bağ var: ön ve arka çapraz bağ. Dizin dönerken ve adım atarken sabit kalmasını bu iki bağ sağlar.
