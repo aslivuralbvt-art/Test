@@ -7,8 +7,8 @@ WrapStyle: 0
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Cap,Inter SemiBold,70,&H00EEF8FF,&H00EEF8FF,&H00202A3A,&H90202A3A,0,0,0,0,100,100,0,0,1,4,3,2,90,90,560,1
-Style: Hook,Inter ExtraBold,104,&H00EEF8FF,&H00EEF8FF,&H00202A3A,&H80202A3A,0,0,0,0,100,100,0,0,1,6,5,8,40,40,190,1
-Style: Tag,Inter SemiBold,58,&H00EEF8FF,&H00EEF8FF,&H006B8BC9,&H006B8BC9,0,0,0,0,100,100,0,0,3,20,0,8,60,60,465,1
+Style: Hook,Inter ExtraBold,92,&H00EEF8FF,&H00EEF8FF,&H00202A3A,&H80202A3A,0,0,0,0,100,100,0,0,1,5,4,8,40,40,95,1
+Style: Tag,Inter SemiBold,58,&H00EEF8FF,&H00EEF8FF,&H006B8BC9,&H006B8BC9,0,0,0,0,100,100,0,0,3,20,0,8,60,60,1000,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
