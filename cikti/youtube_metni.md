@@ -30,7 +30,4 @@ tıraş kılları kalınlaştırır mı, jilet kılları gürleştirir mi, kıl 
 ```
 
 ## Kapak ve yükleme notları
-- Kapak: `kapak_shorts_1080x1920.jpg` — videonun ilk 3 saniyesindeki açılış karesiyle aynı.
-  Mobil YouTube uygulamasında yüklerken "Kapak" kısmından bu kareyi (0:00–0:02 arası) seçebilir ya da görseli yükleyebilirsin.
-- Yüklenecek video: `kil_kesme_efsanesi_short_altyazili.mp4` (1080×1920, 35,6 sn).
-- Videoya altyazı gömülü olduğu için YouTube'un otomatik altyazısını kapalı bırak (iki altyazı üst üste binmesin).
+- Kapak: `kapak_shorts_1080x1920.jpg` — "Bedenine Yolculuk / Doğru Bilinen Yanlışlar" tasarımı. Videonun girişinde başlık yok; kapağı yüklerken kendin ekleyeceksin.
